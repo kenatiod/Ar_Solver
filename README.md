@@ -186,6 +186,15 @@ its sorted half-residue table.
 These archived files document the actual computation. The independent verifier
 and Lean certification are distinct from the original solver's witness checks.
 
+## A118478 data and provenance
+
+- [Orders 1–66, OEIS-style table](b118478_1_66.txt)
+- [Computational provenance and independent checks](A118478_PROVENANCE.md)
+- [SHA-256 archive manifest](SHA256SUMS)
+
+The manifest hashes the archived computational evidence rather than
+claiming identity with the original local byte streams.
+
 ## Independent verification and reproducibility
 
 The original solver's results were independently checked using a different
