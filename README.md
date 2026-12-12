@@ -36,9 +36,7 @@ condition at order `r` is therefore
 
 > `A_r > L_r` ⟹ no prime-complete product exists at order `r`.
 
-Computed exactly, this condition turns on at `r = 14` and the gap
-`log A_r − log L_r` grows monotonically thereafter — the **RAD-CRT wall**,
-many levels earlier than the older `L_r` vs `√P_r` crossing at `r = 30`.
+The computed comparison first holds permanently within the examined range at `r = 14`, forming the **RAD-CRT wall**, earlier than the older `L_r` vs `√P_r` crossing at `r = 30`. The logarithmic gap is not monotone (notably at orders 22, 27 and 37), and permanent separation beyond the examined range remains conjectural.
 
 ## What this program computes
 
@@ -64,8 +62,7 @@ The proof works by showing this lower bound has risen _above_ the smooth ceili
 window has closed: the cheapest possible candidate already exceeds the most 
 expensive allowed one, so no prime-complete product can exist at that order. 
 The values in these tables are the certified left-hand side of that inequality. 
-Their growth — far outpacing `L_r` — is the wall that seals off every order 
-beyond the last known solution.
+Their observed growth relative to `L_r` motivates the conjecture that the wall seals off every order beyond the last known solution; the finite comparisons alone do not prove that conjecture.
 
 ## Methods
 
@@ -179,6 +176,34 @@ its sorted half-residue table.
 - OEIS [A002072](https://oeis.org/A002072) — the smooth ceiling `L_r`.
 - Companion repositories: `LC_Solver`, `Delta_min`, `CRT_Pruning_Survey`,
   `A002072_Solver`.
+
+## Lean certification sub-project (December 2026)
+
+The computational work in this repository is complemented by a dedicated
+formal certification effort in [PrimeCompleteLean](https://github.com/kenatiod/PrimeCompleteLean).
+The exact A118478 convention is the least **positive** integer `k` satisfying
+`P_r | k(k+1)`; the exact floor is a consequence of this divisibility.
+
+A new exact C meet-in-the-middle solver (Claude), and an independently
+implemented C++/GMP fixed-point interval verifier (ChatGPT), executed and
+cross-checked by Ken Clements and ChatGPT, have established computational
+agreement through order 66, including minimality. This is independent
+computational verification, not yet Lean kernel certification of these values.
+
+- [Certification roadmap and mathematical foundations (PR #35)](https://github.com/kenatiod/PrimeCompleteLean/pull/35)
+- [Sub-project roadmap at the initial source revision](https://github.com/kenatiod/PrimeCompleteLean/blob/3617acefdcbbaf286faedc69fcfb39be2f589b02/docs/A118478_CERTIFICATION.md)
+- [Lean CRT and fixed-point filter foundations at the initial source revision](https://github.com/kenatiod/PrimeCompleteLean/blob/3617acefdcbbaf286faedc69fcfb39be2f589b02/PrimeComplete/A118478Certificate/Foundations.lean)
+- [Effective x1z and monotone-tail framework (merged PR #34)](https://github.com/kenatiod/PrimeCompleteLean/pull/34)
+
+The formal sub-project separates checked CRT weights, rounding and circular
+filter completeness, exhaustive split/scan coverage, and scalable kernel
+replay. Its outputs will support Track 1 (effective analytic separation)
+and Track 2W (Wall-directed exclusion). A certified lower bound suffices
+for separation even when exact minimality is not required. Track 0 retains
+its original composite-block meaning.
+
+The Lean sources and proof status are maintained in PrimeCompleteLean;
+this repository remains a home for computational solvers and data.
 
 ## License
 
