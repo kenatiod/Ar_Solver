@@ -177,6 +177,15 @@ its sorted half-residue table.
 - Companion repositories: `LC_Solver`, `Delta_min`, `CRT_Pruning_Survey`,
   `A002072_Solver`.
 
+## High-order C solver and run archive
+
+- [a118478_mitm.c](a118478_mitm.c) — Claude's exact, chunked meet-in-the-middle C solver.
+- [a118478_mitm_notes.md](a118478_mitm_notes.md) — original algorithm and development notes; historical targets and estimates are retained as written.
+- [A118478_run_66.txt](A118478_run_66.txt) — original run transcript through order 66, including build/run commands, b-file comparisons through order 44, and allocation witnesses for orders 55–66.
+
+These archived files document the actual computation. The independent verifier
+and Lean certification are distinct from the original solver's witness checks.
+
 ## Lean certification sub-project (December 2026)
 
 The computational work in this repository is complemented by a dedicated
