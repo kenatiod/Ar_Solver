@@ -1,0 +1,38 @@
+r=20 log T=44.600: depth 12, nodes 8190 (2^13.0), candidates <= T: 1650, admissible: 0
+CERTIFIED: A118478(r) > T
+r=21 log T=45.300: depth 12, nodes 8190 (2^13.0), candidates <= T: 1066, admissible: 0
+CERTIFIED: A118478(r) > T
+r=22 log T=47.400: depth 12, nodes 8190 (2^13.0), candidates <= T: 3168, admissible: 0
+CERTIFIED: A118478(r) > T
+r=23 log T=48.800: depth 13, nodes 16382 (2^14.0), candidates <= T: 301, admissible: 0
+CERTIFIED: A118478(r) > T
+r=24 log T=50.900: depth 13, nodes 16382 (2^14.0), candidates <= T: 888, admissible: 0
+CERTIFIED: A118478(r) > T
+r=25 log T=53.500: depth 13, nodes 16382 (2^14.0), candidates <= T: 4528, admissible: 0
+CERTIFIED: A118478(r) > T
+r=26 log T=54.800: depth 13, nodes 16382 (2^14.0), candidates <= T: 6722, admissible: 0
+CERTIFIED: A118478(r) > T
+r=27 log T=55.400: depth 13, nodes 16382 (2^14.0), candidates <= T: 5057, admissible: 0
+CERTIFIED: A118478(r) > T
+r=28 log T=56.700: depth 14, nodes 32766 (2^15.0), candidates <= T: 360, admissible: 0
+CERTIFIED: A118478(r) > T
+r=29 log T=57.300: depth 13, nodes 16382 (2^14.0), candidates <= T: 7318, admissible: 0
+CERTIFIED: A118478(r) > T
+r=30 log T=58.600: depth 14, nodes 32766 (2^15.0), candidates <= T: 485, admissible: 0
+CERTIFIED: A118478(r) > T
+r=31 log T=62.800: depth 14, nodes 32766 (2^15.0), candidates <= T: 14734, admissible: 0
+CERTIFIED: A118478(r) > T
+r=32 log T=64.000: depth 15, nodes 65534 (2^16.0), candidates <= T: 747, admissible: 0
+CERTIFIED: A118478(r) > T
+r=33 log T=65.800: depth 15, nodes 65534 (2^16.0), candidates <= T: 2014, admissible: 0
+CERTIFIED: A118478(r) > T
+r=34 log T=66.400: depth 15, nodes 65534 (2^16.0), candidates <= T: 1744, admissible: 0
+CERTIFIED: A118478(r) > T
+r=35 log T=69.200: depth 15, nodes 65534 (2^16.0), candidates <= T: 13849, admissible: 0
+CERTIFIED: A118478(r) > T
+r=36 log T=69.800: depth 15, nodes 65534 (2^16.0), candidates <= T: 12196, admissible: 0
+CERTIFIED: A118478(r) > T
+r=37 log T=71.500: depth 16, nodes 131070 (2^17.0), candidates <= T: 854, admissible: 0
+CERTIFIED: A118478(r) > T
+r=38 log T=73.100: depth 16, nodes 131070 (2^17.0), candidates <= T: 2070, admissible: 0
+CERTIFIED: A118478(r) > T

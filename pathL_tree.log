@@ -1,0 +1,40 @@
+r=26 log T=68.300: depth 17, nodes 262142 (2^18.0), candidates <= T: 57708, admissible: 0
+CERTIFIED: A118478(r) > T
+r=27 log T=68.900: depth 17, nodes 262142 (2^18.0), candidates <= T: 29596, admissible: 0
+CERTIFIED: A118478(r) > T
+r=28 log T=70.100: depth 17, nodes 262142 (2^18.0), candidates <= T: 28366, admissible: 0
+CERTIFIED: A118478(r) > T
+r=29 log T=70.600: depth 17, nodes 262142 (2^18.0), candidates <= T: 15894, admissible: 0
+CERTIFIED: A118478(r) > T
+r=30 log T=71.800: depth 17, nodes 262142 (2^18.0), candidates <= T: 19213, admissible: 0
+CERTIFIED: A118478(r) > T
+r=31 log T=75.600: depth 18, nodes 524286 (2^19.0), candidates <= T: 13421, admissible: 0
+CERTIFIED: A118478(r) > T
+r=32 log T=76.700: depth 18, nodes 524286 (2^19.0), candidates <= T: 13370, admissible: 0
+CERTIFIED: A118478(r) > T
+r=33 log T=78.200: depth 18, nodes 524286 (2^19.0), candidates <= T: 20466, admissible: 0
+CERTIFIED: A118478(r) > T
+r=34 log T=78.700: depth 18, nodes 524286 (2^19.0), candidates <= T: 12915, admissible: 0
+CERTIFIED: A118478(r) > T
+r=35 log T=81.200: depth 18, nodes 524286 (2^19.0), candidates <= T: 62134, admissible: 0
+CERTIFIED: A118478(r) > T
+r=36 log T=81.700: depth 18, nodes 524286 (2^19.0), candidates <= T: 41397, admissible: 0
+CERTIFIED: A118478(r) > T
+r=37 log T=83.200: depth 18, nodes 524286 (2^19.0), candidates <= T: 79162, admissible: 0
+CERTIFIED: A118478(r) > T
+r=38 log T=84.600: depth 18, nodes 524286 (2^19.0), candidates <= T: 139726, admissible: 0
+CERTIFIED: A118478(r) > T
+r=39 log T=85.500: depth 18, nodes 524286 (2^19.0), candidates <= T: 150403, admissible: 0
+CERTIFIED: A118478(r) > T
+r=40 log T=86.900: depth 19, nodes 1048574 (2^20.0), candidates <= T: 7036, admissible: 0
+CERTIFIED: A118478(r) > T
+r=41 log T=88.300: depth 19, nodes 1048574 (2^20.0), candidates <= T: 12707, admissible: 0
+CERTIFIED: A118478(r) > T
+r=42 log T=88.700: depth 19, nodes 1048574 (2^20.0), candidates <= T: 8679, admissible: 0
+CERTIFIED: A118478(r) > T
+r=43 log T=90.900: depth 19, nodes 1048574 (2^20.0), candidates <= T: 37910, admissible: 0
+CERTIFIED: A118478(r) > T
+r=44 log T=91.400: depth 19, nodes 1048574 (2^20.0), candidates <= T: 30002, admissible: 0
+CERTIFIED: A118478(r) > T
+r=45 log T=92.200: depth 19, nodes 1048574 (2^20.0), candidates <= T: 34487, admissible: 0
+CERTIFIED: A118478(r) > T

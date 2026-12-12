@@ -1,0 +1,10 @@
+r=20 log T=47.993: depth 13, nodes 16382 (2^14.0), candidates <= T: 5234, admissible: 1
+minimum admissible k <= T: 696537082207206753590
+r=25 log T=67.254: depth 17, nodes 262142 (2^18.0), candidates <= T: 89059, admissible: 1
+minimum admissible k <= T: 161426380685234430031618378949
+r=28 log T=78.840: depth 20, nodes 2097150 (2^21.0), candidates <= T: 68893, admissible: 1
+minimum admissible k <= T: 17376527530646578467434402114640744
+r=30 log T=87.610: depth 21, nodes 4194302 (2^22.0), candidates <= T: 1655696, admissible: 1
+minimum admissible k <= T: 111864677694414289915788562532755718450
+r=32 log T=95.272: depth 23, nodes 16777214 (2^24.0), candidates <= T: 845782, admissible: 1
+minimum admissible k <= T: 237677386422383250538406793947802711579305

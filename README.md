@@ -224,6 +224,15 @@ This is reproducible independent computational verification of minimality,
 not yet Lean kernel certification. The formal project below addresses that
 remaining obligation.
 
+## Threshold exclusion and tail-envelope experiments
+
+- [Descending-prime CRT tree](a118478_threshold_tree.py) and [experiment notes](THRESHOLD_TREE_EXPERIMENTS.md).
+- Original logs: [Path K](pathK_tree.log), [Path L](pathL_tree.log), [exact positive controls](controls.log).
+- [Tail parameter search](tail_windows.py) and [reported results](TAIL_WINDOWS_RUN.md).
+
+These are computational experiments, not kernel certificates. The original
+SHA-256 manifest covers the earlier exact-minimum archive only.
+
 ## Lean certification sub-project (December 2026)
 
 The computational work in this repository is complemented by a dedicated
