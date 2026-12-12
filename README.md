@@ -186,6 +186,35 @@ its sorted half-residue table.
 These archived files document the actual computation. The independent verifier
 and Lean certification are distinct from the original solver's witness checks.
 
+## Independent verification and reproducibility
+
+The original solver's results were independently checked using a different
+arithmetic representation and search procedure: a conservative 64-bit
+fixed-point circular interval filter, Gray-code subset enumeration and exact
+GMP CRT reconstruction of all surviving candidates. The two implementations
+share the underlying CRT mathematics but not the search implementation.
+
+- [a118478_verify.cpp](a118478_verify.cpp) — independent C++17/GMP verifier, with self-tests.
+- [a118478_verify_README.md](a118478_verify_README.md) — original technical documentation, correctness argument and build/run instructions.
+- [a118478_verification_1_53.txt](a118478_verification_1_53.txt) — independent verification through order 53.
+- [Verifed_66.txt](Verifed_66.txt) — Ken Clements's subsequent verification transcript for orders 54–66 (original filename retained).
+
+The two verification transcripts together cover orders 1–66. In the final
+order-66 run, all 256 chunks completed, 262 filtered candidates were
+reconstructed, and no smaller positive admissible start was found. The
+verifier reported `ALL REQUESTED ORDERS PASS`.
+
+The original verifier documentation and first transcript predate the
+completed Mac run; their historical status statements are retained rather
+than retroactively edited. The subsequent transcript supplies the missing
+verification evidence. Source and transcript archives are provided as
+retrieved text; original byte-level hashes in historical logs should be
+checked against the original local files if exact byte identity is required.
+
+This is reproducible independent computational verification of minimality,
+not yet Lean kernel certification. The formal project below addresses that
+remaining obligation.
+
 ## Lean certification sub-project (December 2026)
 
 The computational work in this repository is complemented by a dedicated
